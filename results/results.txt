@@ -1,0 +1,27 @@
+Training 30 random restarts per model with L-BFGS-B (15 uniaxial training points, 4 neurons)...
+
+Stress error (MSE, kPa^2)
+                                                   LV      Basic       PANN
+train               median of 30 runs          0.0594   9.35e-06   0.000166
+                    best-train-loss run      7.81e-05    2.7e-07   1.42e-05
+                    paper                     1.95e-1    1.30e-4    3.91e-5
+uniaxial (extrap)   median of 30 runs        3.07e+04   1.97e+05   6.52e+04
+                    best-train-loss run           259   1.11e+04      9e+06
+                    paper                      9.43e4     1.26e5     6.21e2
+biaxial             median of 30 runs        1.15e+06   1.43e+06   4.27e+05
+                    best-train-loss run      2.08e+05   3.79e+03   1.07e+07
+                    paper                      1.35e5     6.24e5     4.11e3
+simple shear        median of 30 runs        1.63e+06   8.79e+04   0.000435
+                    best-train-loss run      2.68e+06       71.8   3.75e+06
+                    paper                      8.06e5     5.65e4    1.58e-5
+
+Runs with shear error below 1 kPa^2: LV 0/30, Basic 0/30, PANN 21/30
+
+Physics checks on all 30 trained PANNs
+  max |energy at no stretch| : 0.0e+00
+  max |stress at no stretch| : 2.2e-16
+  min energy over 22000 sampled states : 4.965e-06  (30/30 PANNs non-negative)
+
+Trained on data with +100 kPa offset -> stress S11 at the undeformed state
+  Basic NN :    34.020 kPa   (not stress free)
+  PANN     :     0.000 kPa   (zero by construction)
