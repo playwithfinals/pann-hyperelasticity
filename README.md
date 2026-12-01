@@ -2,7 +2,8 @@
 
 [![tests](https://github.com/playwithfinals/pann-hyperelasticity/actions/workflows/ci.yml/badge.svg)](https://github.com/playwithfinals/pann-hyperelasticity/actions)
 
-A neural network that predicts how rubber pushes back when you stretch it, with the rules of physics built into the network itself. This project re-implements the model from a 2023 research paper in about 150 lines of Python (JAX) and repeats one of the paper's experiments.
+A neural network that predicts how rubber pushes back when you stretch it, with the rules of physics built into the network itself. 
+This project re-implements the model from a 2023 research paper in about 150 lines of Python (JAX) and repeats one of the paper's experiments.
 
 Paper: L. Linden, D. K. Klein, K. A. Kalina, J. Brummund, O. Weeger, M. Kästner, [*Neural networks meet hyperelasticity: A guide to enforcing physics*](https://arxiv.org/abs/2302.02403), Journal of the Mechanics and Physics of Solids 179 (2023), [doi:10.1016/j.jmps.2023.105363](https://doi.org/10.1016/j.jmps.2023.105363).
 
@@ -12,7 +13,9 @@ New to the topic? Start with the [simple explainer](docs/EXPLAINER.md).
 
 ![Results](results/pann_results.png)
 
-Top row: stress. Bottom row: stored energy. Thick lines are the runs with the lowest training error, thin lines are all 30 runs.
+Top row is the stress. Bottom row is the stored energy. 
+
+Thick lines are the runs with the lowest training loss, thin lines are all 30 runs.
 
 ## What the model does
 
@@ -39,7 +42,8 @@ Three models, each with 4 neurons and 30 random starts:
 
 ## Results
 
-Error is the average squared difference from the true stress, in kPa² (lower is better). Each number is the median of 30 runs. Full output: [results/results.txt](results/results.txt).
+Error is the average squared difference from the true stress, in kPa² (lower is better). Each number is the median of 30 runs. 
+Full output: [results/results.txt](results/results.txt).
 
 | Test | LV | Basic | PANN | Paper's PANN |
 |---|---:|---:|---:|---:|
